@@ -1,0 +1,301 @@
+.banner-rotulos {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  height: calc(100vh - 72px);
+  max-height: 820px;
+  background-color: #0b0f19;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+/* --- IMAGEN DE FONDO --- */
+.banner-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+/* --- OVERLAY OSCURO PARA LEGIBILIDAD --- */
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    95deg,
+    rgba(11, 15, 25, 0.96) 0%,
+    rgba(11, 15, 25, 0.82) 48%,
+    rgba(11, 15, 25, 0.35) 100%
+  );
+}
+
+/* --- DESTELLO SUTIL TIPO LED ÁMBAR --- */
+.banner-glow {
+  position: absolute;
+  top: -120px;
+  left: -80px;
+  width: 460px;
+  height: 460px;
+  background: radial-gradient(
+    circle,
+    rgba(245, 158, 11, 0.16) 0%,
+    transparent 70%
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* --- CONTENEDOR DE TEXTO --- */
+.banner-container {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.banner-content {
+  max-width: 630px;
+}
+
+.banner-badge {
+  display: inline-block;
+  padding: 0.4rem 0.95rem;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fbbf24;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.banner-title {
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0 0 1.25rem;
+}
+
+.banner-highlight {
+  display: block;
+  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+  font-weight: 700;
+  color: #f59e0b;
+  margin-top: 0.4rem;
+  letter-spacing: -0.01em;
+}
+
+.banner-text {
+  color: #cbd5e1;
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 540px;
+}
+
+/* --- BOTONES --- */
+.banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.banner-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.85rem;
+  background-color: #f59e0b;
+  color: #0b0f19;
+  font-weight: 800;
+  font-size: 0.98rem;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.38);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.banner-btn-primary:hover {
+  background-color: #d97706;
+  transform: translateY(-2px);
+}
+
+.banner-btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.65rem;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.98rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.banner-btn-whatsapp:hover {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  transform: translateY(-2px);
+}
+
+/* --- BARRA SOCIAL LATERAL --- */
+.banner-social {
+  position: absolute;
+  right: 1.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.65rem;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+.banner-social a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.banner-social a:hover {
+  background-color: #f59e0b;
+  color: #0b0f19;
+  transform: scale(1.08);
+}
+
+/* --- CONTROLES INFERIORES --- */
+.banner-controls {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.banner-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.banner-dot {
+  width: 12px;
+  height: 6px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.banner-dot.active {
+  width: 36px;
+  background: #f59e0b;
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.7);
+}
+
+.banner-arrows {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(8px);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.arrow-btn:hover {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.2);
+  color: #f59e0b;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .banner-rotulos {
+    height: auto;
+    min-height: 580px;
+    padding: 4.5rem 0 6rem;
+  }
+
+  .banner-overlay {
+    background: linear-gradient(
+      to top,
+      rgba(11, 15, 25, 0.96) 15%,
+      rgba(11, 15, 25, 0.75) 60%,
+      rgba(11, 15, 25, 0.5) 100%
+    );
+  }
+
+  .banner-social {
+    position: static;
+    transform: none;
+    flex-direction: row;
+    width: fit-content;
+    margin: 0 0 1.5rem 1.5rem;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .banner-rotulos {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-actions {
+    flex-direction: column;
+  }
+
+  .banner-btn-primary,
+  .banner-btn-whatsapp {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .banner-arrows {
+    display: none;
+  }
+}

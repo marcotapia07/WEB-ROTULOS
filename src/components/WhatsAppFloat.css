@@ -1,0 +1,111 @@
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1.2rem 0.7rem 0.85rem;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 28px rgba(22, 163, 74, 0.42),
+    0 4px 12px rgba(11, 15, 25, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  animation: waFloatPulse 3s infinite;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 16px 36px rgba(22, 163, 74, 0.55),
+    0 6px 16px rgba(11, 15, 25, 0.3);
+  filter: brightness(1.04);
+}
+
+.wa-float-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.wa-float-icon {
+  font-size: 1.55rem;
+  color: #ffffff;
+}
+
+.wa-online-dot {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 10px;
+  height: 10px;
+  background-color: #fde047; /* Punto luminoso tipo LED cálido */
+  border: 2px solid #16a34a;
+  border-radius: 50%;
+}
+
+.wa-float-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.wa-float-title {
+  font-size: 0.94rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.wa-float-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@keyframes waFloatPulse {
+  0% {
+    box-shadow: 0 10px 28px rgba(22, 163, 74, 0.42),
+      0 0 0 0 rgba(34, 197, 94, 0.45);
+  }
+  70% {
+    box-shadow: 0 10px 28px rgba(22, 163, 74, 0.42),
+      0 0 0 12px rgba(34, 197, 94, 0);
+  }
+  100% {
+    box-shadow: 0 10px 28px rgba(22, 163, 74, 0.42),
+      0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+/* --- RESPONSIVE MÓVIL --- */
+@media (max-width: 768px) {
+  .whatsapp-float {
+    bottom: 18px;
+    right: 18px;
+    padding: 0.65rem;
+    border-radius: 50%;
+  }
+
+  .wa-float-icon-wrap {
+    width: 42px;
+    height: 42px;
+    background: transparent;
+  }
+
+  .wa-float-icon {
+    font-size: 1.75rem;
+  }
+
+  .wa-float-text {
+    display: none;
+  }
+}
