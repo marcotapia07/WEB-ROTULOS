@@ -8,7 +8,6 @@ import Contact from "./pages/Contact";
 import Catalog from "./pages/Catalog";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import ScrollToTop from "./components/scrollToTop";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 import "./App.css"
 
@@ -31,7 +30,6 @@ function AnimatedRoutes() {
 function App() {
   return (
     <Router>
-      <ScrollToTop />
       <Navbar />
       <AnimatedRoutes />
       <Footer/>
